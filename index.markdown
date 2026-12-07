@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Home
+title: Michael Wakeham
 ---
 
 <div class="profile-container">
